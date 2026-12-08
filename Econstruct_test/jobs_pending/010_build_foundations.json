@@ -1,0 +1,264 @@
+{
+ "action": "build_foundations",
+ "note": "Econstruct test - isolated footings + PC pads (ST-50 / ST-505)",
+ "family_template": "C:\\ProgramData\\Autodesk\\RVT 2027\\Family Templates\\English\\Metric Structural Foundation.rft",
+ "levels": [
+  {
+   "name": "FOUNDATION -4.90",
+   "elevation_mm": -4900
+  },
+  {
+   "name": "BASEMENT SSL -3.50",
+   "elevation_mm": -3500
+  }
+ ],
+ "footings": [
+  {
+   "mark": "F1",
+   "x_mm": 6950.0,
+   "y_mm": 7170.0,
+   "length_x_mm": 1500,
+   "width_y_mm": 1800,
+   "thickness_mm": 400,
+   "top_mm": -4500,
+   "level": "FOUNDATION -4.90"
+  },
+  {
+   "mark": "F1",
+   "x_mm": 10150.0,
+   "y_mm": 7170.0,
+   "length_x_mm": 1500,
+   "width_y_mm": 1800,
+   "thickness_mm": 400,
+   "top_mm": -4500,
+   "level": "FOUNDATION -4.90"
+  },
+  {
+   "mark": "F5",
+   "x_mm": 4500.0,
+   "y_mm": 4750.0,
+   "length_x_mm": 2500,
+   "width_y_mm": 2800,
+   "thickness_mm": 500,
+   "top_mm": -4400,
+   "level": "FOUNDATION -4.90"
+  },
+  {
+   "mark": "F6",
+   "x_mm": 14350.0,
+   "y_mm": 8422.0,
+   "length_x_mm": 2000,
+   "width_y_mm": 7000,
+   "thickness_mm": 500,
+   "top_mm": -4400,
+   "level": "FOUNDATION -4.90"
+  },
+  {
+   "mark": "F2",
+   "x_mm": 14400.0,
+   "y_mm": -1550.0,
+   "length_x_mm": 1800,
+   "width_y_mm": 1800,
+   "thickness_mm": 400,
+   "top_mm": -4500,
+   "level": "FOUNDATION -4.90"
+  },
+  {
+   "mark": "F4",
+   "x_mm": -200.0,
+   "y_mm": 12300.0,
+   "length_x_mm": 1800,
+   "width_y_mm": 3000,
+   "thickness_mm": 500,
+   "top_mm": -4400,
+   "level": "FOUNDATION -4.90"
+  },
+  {
+   "mark": "F3",
+   "x_mm": 10420.0,
+   "y_mm": 15900.0,
+   "length_x_mm": 2800,
+   "width_y_mm": 2500,
+   "thickness_mm": 400,
+   "top_mm": -4500,
+   "level": "FOUNDATION -4.90"
+  }
+ ],
+ "slabs": [
+  {
+   "name": "PC under F1",
+   "type": "PC 300",
+   "thickness_mm": 300,
+   "top_mm": -4900,
+   "level": "FOUNDATION -4.90",
+   "outline_mm": [
+    [
+     5900,
+     5970
+    ],
+    [
+     8000,
+     5970
+    ],
+    [
+     8000,
+     8370
+    ],
+    [
+     5900,
+     8370
+    ]
+   ]
+  },
+  {
+   "name": "PC under F1",
+   "type": "PC 300",
+   "thickness_mm": 300,
+   "top_mm": -4900,
+   "level": "FOUNDATION -4.90",
+   "outline_mm": [
+    [
+     9100,
+     5970
+    ],
+    [
+     11200,
+     5970
+    ],
+    [
+     11200,
+     8370
+    ],
+    [
+     9100,
+     8370
+    ]
+   ]
+  },
+  {
+   "name": "PC under F5",
+   "type": "PC 300",
+   "thickness_mm": 300,
+   "top_mm": -4900,
+   "level": "FOUNDATION -4.90",
+   "outline_mm": [
+    [
+     2950,
+     3050
+    ],
+    [
+     6050,
+     3050
+    ],
+    [
+     6050,
+     6450
+    ],
+    [
+     2950,
+     6450
+    ]
+   ]
+  },
+  {
+   "name": "PC under F6",
+   "type": "PC 300",
+   "thickness_mm": 300,
+   "top_mm": -4900,
+   "level": "FOUNDATION -4.90",
+   "outline_mm": [
+    [
+     13050,
+     4622
+    ],
+    [
+     15650,
+     4622
+    ],
+    [
+     15650,
+     12222
+    ],
+    [
+     13050,
+     12222
+    ]
+   ]
+  },
+  {
+   "name": "PC under F2",
+   "type": "PC 300",
+   "thickness_mm": 300,
+   "top_mm": -4900,
+   "level": "FOUNDATION -4.90",
+   "outline_mm": [
+    [
+     13200,
+     -2750
+    ],
+    [
+     15600,
+     -2750
+    ],
+    [
+     15600,
+     -350
+    ],
+    [
+     13200,
+     -350
+    ]
+   ]
+  },
+  {
+   "name": "PC under F4",
+   "type": "PC 300",
+   "thickness_mm": 300,
+   "top_mm": -4900,
+   "level": "FOUNDATION -4.90",
+   "outline_mm": [
+    [
+     -1400,
+     10500
+    ],
+    [
+     1000,
+     10500
+    ],
+    [
+     1000,
+     14100
+    ],
+    [
+     -1400,
+     14100
+    ]
+   ]
+  },
+  {
+   "name": "PC under F3",
+   "type": "PC 300",
+   "thickness_mm": 300,
+   "top_mm": -4900,
+   "level": "FOUNDATION -4.90",
+   "outline_mm": [
+    [
+     8720,
+     14350
+    ],
+    [
+     12120,
+     14350
+    ],
+    [
+     12120,
+     17450
+    ],
+    [
+     8720,
+     17450
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+# Local/build artifacts
+.vs/
+.vscode/
+bin/
+obj/
+*.log
+*.pdb
+*.dll
+
+# Proprietary or large project assets
+03 ISO 19650 Standards PDF/
+05 OCR Searchable Codes/
+ETABS_outputs/
+Families/
+trial 00/
+*.rvt
+*.rfa
+*.dwg
+*.dxf
+*.pdf
+*.xlsx

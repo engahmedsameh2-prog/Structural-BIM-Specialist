@@ -19,3 +19,8 @@ trial 00/
 *.dxf
 *.pdf
 *.xlsx
+
+# Local Revit/CAD working files
+Econstruct_test/renders/
+Econstruct_test/*.txt
+Econstruct_test/*.scr
